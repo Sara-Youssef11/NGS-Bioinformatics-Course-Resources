@@ -2,7 +2,13 @@
 
 This guide summarizes the commands used to automate FastQC analysis across multiple sequencing files and combine the results using MultiQC.
 
-## 1. Create the Project Directory
+## 1. Activate the Conda Environment
+
+```bash
+conda activate ngs_env
+```
+
+## 2. Create the Project Directory
 
 Create a directory for the original FASTQ files and move into it:
 
@@ -10,13 +16,13 @@ Create a directory for the original FASTQ files and move into it:
 mkdir -p ~/NGS_practical/fastq_files && cd ~/NGS_practical/fastq_files
 ```
 
-## 2. Download the Sequencing Data
+## 3. Download the Sequencing Data
 
 ```bash
 wget https://de.cyverse.org/dl/d/3CE425D7-ECDE-46B8-AB7F-FAF07048AD42/samples.tar.gz
 ```
 
-## 3. Extract the Downloaded Archive
+## 4. Extract the Downloaded Archive
 
 ```bash
 tar xvzf samples.tar.gz
@@ -28,13 +34,7 @@ Inspect the extracted files:
 ls
 ```
 
-**Note:** Check the FASTQ filename extensions before running the FastQC loop. The command below assumes `.fq.gz` files.
-
-## 4. Activate the Conda Environment
-
-```bash
-conda activate ngs_env
-```
+**Note:** Check the FASTQ filename extensions before running the FastQC loop. The command below assumes `.fq.gz` files. 
 
 Check that FastQC is available:
 
