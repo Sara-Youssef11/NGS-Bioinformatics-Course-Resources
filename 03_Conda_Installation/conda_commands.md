@@ -71,7 +71,7 @@ These settings configure the channels Conda uses to find software packages.
 Create an environment named `ngs_env`:
 
 ```bash
-conda create -n ngs_env
+conda create -n ngs_env python=3.11
 ```
 
 Type `y` and press Enter when prompted.
@@ -93,5 +93,4 @@ conda deactivate
 This returns you to the previous Conda environment.
 
 ---
-
 **Important:** The `ngs_env` environment will be used throughout the course to manage the bioinformatics software required for subsequent practicals.
