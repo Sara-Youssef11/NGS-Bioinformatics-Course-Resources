@@ -45,7 +45,7 @@ fastqc --version
 ## 5. Install MultiQC
 
 ```bash
-conda install -c bioconda multiqc
+conda install -c conda-forge -c bioconda multiqc
 ```
 
 Verify the installation:
